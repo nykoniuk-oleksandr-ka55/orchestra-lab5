@@ -1,0 +1,10 @@
+permanent;1;Heorhii;Ahratina;string;25000
+permanent;2;Andrii;Voichuk;string;22000
+permanent;3;Volodymyr;Ovcharchyn;wind;22000
+permanent;4;Nadiia;Ovcharchyn;string;21000
+invited;5;Oles;Zhuravchak;wind;8000
+invited;6;Vladyslav;Vakoliuk;string;6500
+invited;7;Andrii;Stovpiuk;string;6000
+invited;8;Oleksandr;Bozhyk;string;5500
+invited;9;Tetiana;Pavliuk;percussion;2000.5
+concertmaster;10;Iryna;Kovalenko;string;30000;3000
