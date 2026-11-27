@@ -8,6 +8,7 @@
 
 class Performance;
 
+// Клієнт фабричного методу: створює музикантів з файлу через MusicianFactory.
 class FileManager {
  public:
   explicit FileManager(const std::string& file_name);

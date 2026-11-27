@@ -5,6 +5,7 @@
 
 #include "group.h"
 
+// Фабричний метод: Product - абстрактний продукт, який створюють фабрики.
 class Musician {
  public:
   Musician(int id, std::string  name, const std::string& surname,

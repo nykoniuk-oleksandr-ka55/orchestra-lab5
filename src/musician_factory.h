@@ -21,19 +21,21 @@ class MusicianFactory {
   static const MusicianFactory* ForKind(const std::string& kind);
 };
 
-// ConcreteCreator-и: кожен створює свій тип музиканта.
+// Фабричний метод: ConcreteCreator - створює PermanentMusician.
 class PermanentMusicianFactory : public MusicianFactory {
  public:
   std::shared_ptr<Musician> CreateMusician(
       const MusicianData& data) const override;
 };
 
+// Фабричний метод: ConcreteCreator - створює InvitedMusician.
 class InvitedMusicianFactory : public MusicianFactory {
  public:
   std::shared_ptr<Musician> CreateMusician(
       const MusicianData& data) const override;
 };
 
+// Фабричний метод: ConcreteCreator - створює Concertmaster.
 class ConcertmasterFactory : public MusicianFactory {
  public:
   std::shared_ptr<Musician> CreateMusician(

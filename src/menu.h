@@ -9,6 +9,8 @@
 #include "performance.h"
 #include "ui.h"
 
+// Клієнт обох патернів: створює музикантів через MusicianFactory
+// і обирає стратегію FeeStrategy для виступу.
 class Menu {
  public:
   Menu();

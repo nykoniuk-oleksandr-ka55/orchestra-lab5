@@ -3,6 +3,7 @@
 #include "permanent_musician.h"
 
 
+// Фабричний метод: ConcreteProduct (створює ConcertmasterFactory).
 class Concertmaster: public PermanentMusician {
 private:
     double concert_bonus;

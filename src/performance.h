@@ -9,6 +9,7 @@
 
 class Musician;
 
+// Стратегія: Context - зберігає стратегію і делегує їй розрахунок гонорару.
 class Performance {
 private:
     std::string performance_date;

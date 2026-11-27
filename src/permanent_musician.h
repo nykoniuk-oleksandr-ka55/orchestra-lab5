@@ -6,6 +6,7 @@
 #include "group.h"
 #include "musician.h"
 
+// Фабричний метод: ConcreteProduct (створює PermanentMusicianFactory).
 class PermanentMusician : public Musician {
  public:
   PermanentMusician(int id, const std::string& name, const std::string& surname,

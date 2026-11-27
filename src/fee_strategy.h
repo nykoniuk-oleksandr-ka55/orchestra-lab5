@@ -19,6 +19,7 @@ class FeeStrategy {
   virtual std::string GetName() const = 0;
 };
 
+// Стратегія: ConcreteStrategy.
 // Звичайний концерт: сума гонорарів без змін.
 class RegularFeeStrategy : public FeeStrategy {
  public:
@@ -27,6 +28,7 @@ class RegularFeeStrategy : public FeeStrategy {
   std::string GetName() const override;
 };
 
+// Стратегія: ConcreteStrategy.
 // Святковий концерт: надбавка 50 відсотків до кожного гонорару.
 class HolidayFeeStrategy : public FeeStrategy {
  public:
@@ -37,6 +39,7 @@ class HolidayFeeStrategy : public FeeStrategy {
   std::string GetName() const override;
 };
 
+// Стратегія: ConcreteStrategy.
 // Благодійний концерт: запрошені музиканти отримують половину гонорару.
 class CharityFeeStrategy : public FeeStrategy {
  public:

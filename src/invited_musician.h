@@ -4,6 +4,7 @@
 #include "musician.h"
 #include <string>
 
+// Фабричний метод: ConcreteProduct (створює InvitedMusicianFactory).
 class InvitedMusician : public Musician {
 private:
     double performance_fee;
